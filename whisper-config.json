@@ -27,7 +27,7 @@
         "beam_size": 3,
         "vad_filter": true,
         "condition_on_previous_text": false,
-        "initial_prompt": "Cette dictée est en français. Certains termes utilisés peuvent être Vousk-prod., Vousk, PongFlow, Ping, FFTT, SPIDD v2, Girpe-v2, BMad, JA",
+        "initial_prompt": "Cette dictée est en français. Certains termes utilisés peuvent être Vousk-prod., Vousk, PongFlow, Ping, FFTT, SPIDD v2, Girpe-v2, BMad, JA, Rasanter, NUZN, Comfy, ComfyUI, repo, Copilot, Copilot CLI, AWS CLI, CorridorKey",
         "no_speech_threshold": null,
         "debug_transcription": false,
         "short_text_max_words": 3
@@ -35,20 +35,17 @@
     "post_processing": {
         "apply_spoken_punctuation": false,
         "spoken_punctuation": {
-            "[,\\s]*[-–]?\\s*Doppelpunkt[,\\s]*": ": ",
-            "[,\\s]*[-–]?\\s*Semikolon[,\\s]*": "; ",
-            "[,\\s]*[-–]?\\s*Ausrufezeichen": "!",
-            "[,\\s]*[-–]?\\s*Fragezeichen": "?",
-            "[,\\s]*[-–]?\\s*Gedankenstrich[,\\s]*": " - ",
-            "[,\\s]*[-–]?\\s*(?:Schrägstrich|Slash)[,\\s]*": "/",
-            "[,\\s]*[-–]?\\s*Anführungszeichen[,\\s]*": "\"",
-            "[,\\s]*[-–]?\\s*Punkt": "."
+            "[,\\s]*[-–]?\\s*double point[,\\s]*": " : ",
+            "[,\\s]*[-–]?\\s*point virguel[,\\s]*": "; ",
+            "[,\\s]*[-–]?\\s*tiret[,\\s]*": " - ",
+            "[,\\s]*[-–]?\\s*slash[,\\s]*": "/"
         },
         "word_corrections": {
             "\\b(?:W|V)(?:u|o|oo|ou|uo)s(?:k|c)\\b": "Vousk",
             "\\bvouskprod\\b": "Vousk-prod.",
             "\\bJIA\\b": "JA",
-            "\\bSPID\\b": "SPIDD"
+            "\\bSPID\\b": "SPIDD",
+            "\\bripot?s?\\b": "repository"
         },
         "hallucination_phrases": []
     }
